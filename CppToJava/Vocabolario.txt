@@ -1,0 +1,6 @@
+albero tree
+banca bank
+casa home
+finestra window
+dalla from
+con with
