@@ -1,0 +1,8 @@
+# Eclipse metadata
+.metadata/
+*.class
+bin/
+.settings/
+
+# OS files
+.DS_Store
